@@ -1,0 +1,788 @@
+{
+  "id": 6738,
+  "title": "The mixed chart below shows the number of cars sold and the average price of cars in Country X between 2015 and 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "paragraph": "Biểu đồ hỗn hợp minh họa số lượng xe ô tô bán ra và giá trung bình của xe ô tô tại Quốc gia X trong khoảng thời gian năm năm từ 2015 đến 2019.\n\nNhìn chung, số lượng xe bán ra tăng đều đặn từ năm 2015 đến năm 2018 nhưng giảm nhẹ vào năm 2019. Ngược lại, giá trung bình của xe ô tô lại giảm liên tục trong cùng khoảng thời gian này.\n\nCụ thể, doanh số bán xe bắt đầu ở mức 15.000 chiếc vào năm 2015 và tăng lên hàng năm, đạt đỉnh điểm 25.000 chiếc vào năm 2018. Tuy nhiên, đã có sự giảm nhẹ xuống còn 23.000 chiếc vào năm 2019. Mặt khác, giá trung bình của xe ô tô giảm dần từ 20.000 USD vào năm 2015 xuống còn 18.000 USD vào năm 2019.\n\nDữ liệu này cho thấy khi giá xe giảm, lượng xe bán ra tăng lên, có thể do giá thấp hơn làm cho xe trở nên dễ tiếp cận hơn. Mặc dù doanh số bán xe giảm nhẹ vào năm 2019, tổng thể doanh số vẫn cao hơn nhiều so với lúc bắt đầu giai đoạn. Xu hướng ngược chiều giữa doanh số và giá cho thấy mối quan hệ mà chi phí thấp hơn có thể đã khuyến khích nhiều người mua xe hơn.",
+  "vocabs": [
+      {
+          "id": 128840,
+          "keyword": "chart",
+          "type": "Word",
+          "details": {
+              "meaning": "bảng biểu, biểu đồ",
+              "pronunciation": "tʃɑrt"
+          },
+          "status": null,
+          "example": "The sales `chart` shows a significant increase in revenue."
+      },
+      {
+          "id": 10717,
+          "keyword": "cars",
+          "type": "Word",
+          "details": {
+              "meaning": "Phương tiện giao thông bốn bánh.",
+              "pronunciation": "kɑrz"
+          },
+          "status": null,
+          "example": "She drives a new `car` to work every day."
+      },
+      {
+          "id": 26609,
+          "keyword": "price",
+          "type": "Word",
+          "details": {
+              "meaning": "giá cả, giá tiền",
+              "pronunciation": "praɪs"
+          },
+          "status": null,
+          "example": "The `price` of the car is very high."
+      },
+      {
+          "id": 268747,
+          "keyword": "Country",
+          "type": "Word",
+          "details": {
+              "meaning": "Quốc gia",
+              "pronunciation": "ˈkʌn.tri"
+          },
+          "status": null,
+          "example": "France is a beautiful `country` known for its culture and cuisine."
+      },
+      {
+          "id": 1282,
+          "keyword": "years",
+          "type": "Word",
+          "details": {
+              "meaning": "năm tháng, thời gian kéo dài",
+              "pronunciation": "jɪrz"
+          },
+          "status": null,
+          "example": "He spent several `years` traveling the world."
+      },
+      {
+          "id": 614,
+          "keyword": "increase",
+          "type": "Word",
+          "details": {
+              "meaning": "tăng lên",
+              "pronunciation": "/ɪnˈkriːs/"
+          },
+          "status": null,
+          "example": "We need to `increase` our efforts to conserve energy."
+      },
+      {
+          "id": 4381,
+          "keyword": "decrease",
+          "type": "Word",
+          "details": {
+              "meaning": "Giảm bớt, giảm thiểu.",
+              "pronunciation": "/dɪˈkriːs/"
+          },
+          "status": null,
+          "example": "We need to `decrease` our expenses to save money."
+      },
+      {
+          "id": 116,
+          "keyword": "average",
+          "type": "Word",
+          "details": {
+              "meaning": "trung bình",
+              "pronunciation": "ˈæv(ə)rɪdʒ"
+          },
+          "status": null,
+          "example": "Her performance was quite `average`, nothing remarkable."
+      },
+      {
+          "id": 5330,
+          "keyword": "sales",
+          "type": "Word",
+          "details": {
+              "meaning": "Doanh thu hoặc hoạt động bán hàng.",
+              "pronunciation": "seɪlz"
+          },
+          "status": null,
+          "example": "The company's `sales` have increased this quarter."
+      },
+      {
+          "id": 30291,
+          "keyword": "units",
+          "type": "Word",
+          "details": {
+              "meaning": "đơn vị",
+              "pronunciation": "ˈjunɪts"
+          },
+          "status": null,
+          "example": "The apartment has several living `units`."
+      },
+      {
+          "id": 847,
+          "keyword": "peak",
+          "type": "Word",
+          "details": {
+              "meaning": "đỉnh, điểm cao nhất",
+              "pronunciation": "piːk"
+          },
+          "status": null,
+          "example": "They reached the `peak` of the mountain at sunrise."
+      },
+      {
+          "id": 246387,
+          "keyword": "drop",
+          "type": "Word",
+          "details": {
+              "meaning": "rơi, thả xuống, giảm sút",
+              "pronunciation": "drɑp"
+          },
+          "status": null,
+          "example": "She accidentally `dropped` her phone on the floor."
+      },
+      {
+          "id": 5359,
+          "keyword": "data",
+          "type": "Word",
+          "details": {
+              "meaning": "Dữ liệu, thông tin được thu thập và phân tích.",
+              "pronunciation": "/ˈdeɪtə/"
+          },
+          "status": null,
+          "example": "The researchers collected `data` from thousands of participants."
+      },
+      {
+          "id": 6664,
+          "keyword": "prices",
+          "type": "Word",
+          "details": {
+              "meaning": "Giá cả",
+              "pronunciation": "/praɪsɪz/"
+          },
+          "status": null,
+          "example": "The `prices` of goods have increased again."
+      },
+      {
+          "id": 37,
+          "keyword": "affordable",
+          "type": "Word",
+          "details": {
+              "meaning": "Có thể chi trả được.",
+              "pronunciation": "/əˈfɔːrdəbl/"
+          },
+          "status": null,
+          "example": "The new apartment is very `affordable` for families."
+      },
+      {
+          "id": 5619,
+          "keyword": "trends",
+          "type": "Word",
+          "details": {
+              "meaning": "Những xu hướng hoặc thay đổi trong một lĩnh vực cụ thể.",
+              "pronunciation": "trɛnd"
+          },
+          "status": null,
+          "example": "The latest `trends` in technology are fascinating."
+      },
+      {
+          "id": 6976,
+          "keyword": "relationship",
+          "type": "Word",
+          "details": {
+              "meaning": "Mối quan hệ.",
+              "pronunciation": "/rɪˈleɪʃənˌʃɪp/"
+          },
+          "status": null,
+          "example": "She has a close `relationship` with her family."
+      },
+      {
+          "id": 5548,
+          "keyword": "costs",
+          "type": "Word",
+          "details": {
+              "meaning": "Chi phí, giá cả.",
+              "pronunciation": "kɔsts"
+          },
+          "status": null,
+          "example": "The `costs` of living have increased significantly this year."
+      },
+      {
+          "id": 8572,
+          "keyword": "people",
+          "type": "Word",
+          "details": {
+              "meaning": "Người, con người.",
+              "pronunciation": "ˈpiːpəl"
+          },
+          "status": null,
+          "example": "Many `people` attended the concert last night."
+      },
+      {
+          "id": 268706,
+          "keyword": "mixed chart",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "biểu đồ tổng hợp nhiều loại dữ liệu hoặc nhiều dạng dữ liệu khác nhau",
+              "pronunciation": "ˈmɪkst ʧɑrt"
+          },
+          "status": null,
+          "example": "The report included a `mixed chart` showing sales trends and market share."
+      },
+      {
+          "id": 259344,
+          "keyword": "number of cars",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "số lượng xe ô tô",
+              "pronunciation": "ˈnʌmbər əv kɑrz"
+          },
+          "status": null,
+          "example": "The `number of cars` on the road has increased significantly in recent years."
+      },
+      {
+          "id": 268743,
+          "keyword": "average price",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "giá trung bình",
+              "pronunciation": "ˈæv(ə)rɪdʒ praɪs"
+          },
+          "status": null,
+          "example": "The `average price` of a new car has increased this year."
+      },
+      {
+          "id": 268708,
+          "keyword": "car sales",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "bán xe ô tô",
+              "pronunciation": "kɑr seɪlz"
+          },
+          "status": null,
+          "example": "He works in `car sales` at a local dealership."
+      },
+      {
+          "id": 234713,
+          "keyword": "small drop",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "giọt nhỏ",
+              "pronunciation": "smɔːl drɑp"
+          },
+          "status": null,
+          "example": "A `small drop` of water fell from the leaf."
+      },
+      {
+          "id": 165143,
+          "keyword": "same period",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "cùng khoảng thời gian",
+              "pronunciation": null
+          },
+          "status": null,
+          "example": "The two projects were completed in the `same period`."
+      },
+      {
+          "id": 268740,
+          "keyword": "car prices",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "giá cả ô tô",
+              "pronunciation": "kɑr ˈpraɪsɪz"
+          },
+          "status": null,
+          "example": "The `car prices` have increased significantly this year."
+      },
+      {
+          "id": 167216,
+          "keyword": "overall sales",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "tổng doanh số bán hàng",
+              "pronunciation": "ˈoʊvərˌɔl seɪlz"
+          },
+          "status": null,
+          "example": "The `overall sales` increased by 15% this quarter."
+      },
+      {
+          "id": 268748,
+          "keyword": "start of period",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "bắt đầu của một khoảng thời gian hoặc kỳ hạn",
+              "pronunciation": null
+          },
+          "status": null,
+          "example": "The `start of period` marks the beginning of the new school semester."
+      },
+      {
+          "id": 268745,
+          "keyword": "opposite trends",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "xu hướng trái ngược nhau",
+              "pronunciation": "ˈɑːpəzɪt ˈtrɛndz"
+          },
+          "status": null,
+          "example": "The stock market and bond market often show `opposite trends` during economic shifts."
+      },
+      {
+          "id": 268749,
+          "keyword": "illustrates the number",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "minh họa con số",
+              "pronunciation": "ˈɪləstreɪts ðə ˈnʌmbər"
+          },
+          "status": null,
+          "example": "The chart `illustrates the number` of visitors over the past year."
+      },
+      {
+          "id": 268750,
+          "keyword": "cars sold",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "xe ô tô được bán",
+              "pronunciation": "kɑrz soʊld"
+          },
+          "status": null,
+          "example": "The number of `cars sold` increased significantly last year."
+      },
+      {
+          "id": 268752,
+          "keyword": "price of cars",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "giá của xe ô tô",
+              "pronunciation": "praɪs əv kɑrz"
+          },
+          "status": null,
+          "example": "The `price of cars` has increased significantly this year."
+      },
+      {
+          "id": 268753,
+          "keyword": "started at",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "bắt đầu tại một thời điểm hoặc địa điểm cụ thể",
+              "pronunciation": "ˈstɑːrtɪd æt"
+          },
+          "status": null,
+          "example": "The meeting `started at` 9 AM sharp."
+      },
+      {
+          "id": 268761,
+          "keyword": "reaching a peak",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "đạt đến đỉnh cao hoặc điểm cao nhất",
+              "pronunciation": "ˈriːtʃɪŋ ə piːk"
+          },
+          "status": null,
+          "example": "The company's sales have been `reaching a peak` this quarter."
+      },
+      {
+          "id": 268751,
+          "keyword": "fell gradually",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "rụng dần dần",
+              "pronunciation": "fɛl ˈɡrædʒuəli"
+          },
+          "status": null,
+          "example": "The temperature began to `fell gradually` as night approached."
+      },
+      {
+          "id": 29142,
+          "keyword": "suggests that",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "gợi ý rằng",
+              "pronunciation": "səˈdʒɛsts ðæt"
+          },
+          "status": null,
+          "example": "The data `suggests that` the new policy is effective."
+      },
+      {
+          "id": 268767,
+          "keyword": "were sold",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "đã được bán",
+              "pronunciation": "wɜr soʊld"
+          },
+          "status": null,
+          "example": "The paintings `were sold` at the auction last night."
+      },
+      {
+          "id": 268754,
+          "keyword": "made cars",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "xe ô tô được sản xuất",
+              "pronunciation": "meɪd kɑrz"
+          },
+          "status": null,
+          "example": "The factory has `made cars` for over 50 years."
+      },
+      {
+          "id": 268755,
+          "keyword": "may have encouraged",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "có thể đã khuyến khích",
+              "pronunciation": "meɪ hæv ɪnˈkɜːrɪdʒd"
+          },
+          "status": null,
+          "example": "They `may have encouraged` him to apply for the job."
+      },
+      {
+          "id": 268757,
+          "keyword": "to buy cars",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "mua ô tô",
+              "pronunciation": "tuː baɪ kɑːrz"
+          },
+          "status": null,
+          "example": "Many people want `to buy cars` with the latest technology."
+      },
+      {
+          "id": 268706,
+          "keyword": "mixed chart",
+          "type": "Adjective phrase",
+          "details": {
+              "meaning": "biểu đồ tổng hợp nhiều loại dữ liệu hoặc nhiều dạng dữ liệu khác nhau",
+              "pronunciation": "ˈmɪkst ʧɑrt"
+          },
+          "status": null,
+          "example": "The report included a `mixed chart` showing sales trends and market share."
+      },
+      {
+          "id": 268743,
+          "keyword": "average price",
+          "type": "Adjective phrase",
+          "details": {
+              "meaning": "giá trung bình",
+              "pronunciation": "ˈæv(ə)rɪdʒ praɪs"
+          },
+          "status": null,
+          "example": "The `average price` of a new car has increased this year."
+      },
+      {
+          "id": 268766,
+          "keyword": "continuous decline",
+          "type": "Adjective phrase",
+          "details": {
+              "meaning": "sự suy giảm liên tục",
+              "pronunciation": "kənˈtɪn.ju.əs dɪˈklaɪn"
+          },
+          "status": null,
+          "example": "The company has experienced a `continuous decline` in profits for the past year."
+      },
+      {
+          "id": 234713,
+          "keyword": "small drop",
+          "type": "Adjective phrase",
+          "details": {
+              "meaning": "giọt nhỏ",
+              "pronunciation": "smɔːl drɑp"
+          },
+          "status": null,
+          "example": "A `small drop` of water fell from the leaf."
+      },
+      {
+          "id": 268756,
+          "keyword": "slight fall",
+          "type": "Adjective phrase",
+          "details": {
+              "meaning": "sự giảm nhẹ, giảm nhẹ một chút",
+              "pronunciation": "slaɪt fɔl"
+          },
+          "status": null,
+          "example": "There was a `slight fall` in temperature last night."
+      },
+      {
+          "id": 18447,
+          "keyword": "lower prices",
+          "type": "Adjective phrase",
+          "details": {
+              "meaning": "giá thấp hơn",
+              "pronunciation": "/ˈloʊər ˈpraɪsɪz/"
+          },
+          "status": null,
+          "example": "The store is offering `lower prices` on all electronics this week."
+      },
+      {
+          "id": 167216,
+          "keyword": "overall sales",
+          "type": "Adjective phrase",
+          "details": {
+              "meaning": "tổng doanh số bán hàng",
+              "pronunciation": "ˈoʊvərˌɔl seɪlz"
+          },
+          "status": null,
+          "example": "The `overall sales` increased by 15% this quarter."
+      },
+      {
+          "id": 268745,
+          "keyword": "opposite trends",
+          "type": "Adjective phrase",
+          "details": {
+              "meaning": "xu hướng trái ngược nhau",
+              "pronunciation": "ˈɑːpəzɪt ˈtrɛndz"
+          },
+          "status": null,
+          "example": "The stock market and bond market often show `opposite trends` during economic shifts."
+      },
+      {
+          "id": 132382,
+          "keyword": "over five years",
+          "type": "Adverbial phrase",
+          "details": {
+              "meaning": "hơn năm năm",
+              "pronunciation": "ˌoʊvər ˈfaɪv ˈjɪərz"
+          },
+          "status": null,
+          "example": "She has lived in that city for `over five years`."
+      },
+      {
+          "id": 133836,
+          "keyword": "from 2015",
+          "type": "Adverbial phrase",
+          "details": {
+              "meaning": "từ năm 2015 trở đi",
+              "pronunciation": "n/a"
+          },
+          "status": null,
+          "example": "The company has been profitable `from 2015`."
+      },
+      {
+          "id": 136999,
+          "keyword": "in 2019",
+          "type": "Adverbial phrase",
+          "details": {
+              "meaning": "vào năm 2019",
+              "pronunciation": null
+          },
+          "status": null,
+          "example": "Many important events happened `in 2019`."
+      },
+      {
+          "id": 10912,
+          "keyword": "every year",
+          "type": "Adverbial phrase",
+          "details": {
+              "meaning": "mỗi năm",
+              "pronunciation": "ˈɛv.ri jɪr"
+          },
+          "status": null,
+          "example": "We go on vacation to the beach `every year`."
+      },
+      {
+          "id": 26742,
+          "keyword": "at the start",
+          "type": "Adverbial phrase",
+          "details": {
+              "meaning": "bắt đầu, ngay từ lúc đầu",
+              "pronunciation": "æt ðə stɑrt"
+          },
+          "status": null,
+          "example": "She knew the answer `at the start` of the meeting."
+      },
+      {
+          "id": 268763,
+          "keyword": "throughout the period",
+          "type": "Adverbial phrase",
+          "details": {
+              "meaning": "trong suốt khoảng thời gian",
+              "pronunciation": "θruːˈaʊt ðə ˈpɪriəd"
+          },
+          "status": null,
+          "example": "She lived in New York `throughout the period` of her studies."
+      },
+      {
+          "id": 5318,
+          "keyword": "in contrast",
+          "type": "Adverbial phrase",
+          "details": {
+              "meaning": "trái ngược",
+              "pronunciation": "ɪn ˈkɒntrɑːst"
+          },
+          "status": null,
+          "example": "The weather is very warm today; `in contrast`, it was freezing yesterday."
+      },
+      {
+          "id": 8768,
+          "keyword": "on the other hand",
+          "type": "Adverbial phrase",
+          "details": {
+              "meaning": "ngược lại",
+              "pronunciation": "/ɔn ði ˈʌðər hænd/"
+          },
+          "status": null,
+          "example": "`on the other hand`, the evidence suggests a different conclusion."
+      },
+      {
+          "id": 268764,
+          "keyword": "possibly because",
+          "type": "Adverbial phrase",
+          "details": {
+              "meaning": "có thể là do",
+              "pronunciation": null
+          },
+          "status": null,
+          "example": "She didn't come to the party `possibly because` she was feeling unwell."
+      },
+      {
+          "id": 72465,
+          "keyword": "of cars",
+          "type": "Prepositional phrase",
+          "details": {
+              "meaning": "thuộc về ô tô",
+              "pronunciation": null
+          },
+          "status": null,
+          "example": "The showroom is full of items `of cars`."
+      },
+      {
+          "id": 268668,
+          "keyword": "in Country X",
+          "type": "Prepositional phrase",
+          "details": {
+              "meaning": "ở Quốc gia X",
+              "pronunciation": "ɪn ˈkʌntri ɛks"
+          },
+          "status": null,
+          "example": "Many economic policies are implemented `in Country X` to boost growth."
+      },
+      {
+          "id": 133836,
+          "keyword": "from 2015",
+          "type": "Prepositional phrase",
+          "details": {
+              "meaning": "từ năm 2015 trở đi",
+              "pronunciation": "n/a"
+          },
+          "status": null,
+          "example": "The company has been profitable `from 2015`."
+      },
+      {
+          "id": 268742,
+          "keyword": "to 2019",
+          "type": "Prepositional phrase",
+          "details": {
+              "meaning": "đến năm 2019",
+              "pronunciation": null
+          },
+          "status": null,
+          "example": "The data is accurate `to 2019`."
+      },
+      {
+          "id": 136999,
+          "keyword": "in 2019",
+          "type": "Prepositional phrase",
+          "details": {
+              "meaning": "vào năm 2019",
+              "pronunciation": null
+          },
+          "status": null,
+          "example": "Many important events happened `in 2019`."
+      },
+      {
+          "id": 268762,
+          "keyword": "at 15,000 units",
+          "type": "Prepositional phrase",
+          "details": {
+              "meaning": "ở mức 15.000 đơn vị",
+              "pronunciation": "æt ˈfɪfˌtin ˈθaʊzənd ˈjunɪts"
+          },
+          "status": null,
+          "example": "The factory produces goods `at 15,000 units` per month."
+      },
+      {
+          "id": 26742,
+          "keyword": "at the start",
+          "type": "Prepositional phrase",
+          "details": {
+              "meaning": "bắt đầu, ngay từ lúc đầu",
+              "pronunciation": "æt ðə stɑrt"
+          },
+          "status": null,
+          "example": "She knew the answer `at the start` of the meeting."
+      },
+      {
+          "id": 268768,
+          "keyword": "from 2015 to 2018",
+          "type": "Prepositional phrase",
+          "details": {
+              "meaning": "từ năm 2015 đến năm 2018",
+              "pronunciation": null
+          },
+          "status": null,
+          "example": "The company grew significantly `from 2015 to 2018`."
+      },
+      {
+          "id": 268759,
+          "keyword": "than at the start",
+          "type": "Prepositional phrase",
+          "details": {
+              "meaning": "ở đầu câu hoặc cụm từ",
+              "pronunciation": "N/A"
+          },
+          "status": null,
+          "example": "She felt nervous `at the start` of the meeting."
+      },
+      {
+          "id": 268754,
+          "keyword": "made cars",
+          "type": "Phrasal verb",
+          "details": {
+              "meaning": "xe ô tô được sản xuất",
+              "pronunciation": "meɪd kɑrz"
+          },
+          "status": null,
+          "example": "The factory has `made cars` for over 50 years."
+      },
+      {
+          "id": 268751,
+          "keyword": "fell gradually",
+          "type": "Phrasal verb",
+          "details": {
+              "meaning": "rụng dần dần",
+              "pronunciation": "fɛl ˈɡrædʒuəli"
+          },
+          "status": null,
+          "example": "The temperature began to `fell gradually` as night approached."
+      },
+      {
+          "id": 268753,
+          "keyword": "started at",
+          "type": "Phrasal verb",
+          "details": {
+              "meaning": "bắt đầu tại một thời điểm hoặc địa điểm cụ thể",
+              "pronunciation": "ˈstɑːrtɪd æt"
+          },
+          "status": null,
+          "example": "The meeting `started at` 9 AM sharp."
+      },
+      {
+          "id": 268769,
+          "keyword": "reaching peak",
+          "type": "Phrasal verb",
+          "details": {
+              "meaning": "đạt đến đỉnh cao, đạt tới điểm cao nhất",
+              "pronunciation": "ˈriː.tʃɪŋ piːk"
+          },
+          "status": null,
+          "example": "The athlete is `reaching peak` performance before the championships."
+      }
+  ],
+  "segment": [
+      "Biểu đồ hỗn hợp minh họa số lượng xe ô tô bán ra và giá trung bình của xe ô tô tại Quốc gia X trong khoảng thời gian năm năm từ 2015 đến 2019.",
+      "Nhìn chung, số lượng xe bán ra tăng đều đặn từ năm 2015 đến năm 2018 nhưng giảm nhẹ vào năm 2019.",
+      "Ngược lại, giá trung bình của xe ô tô lại giảm liên tục trong cùng khoảng thời gian này.",
+      "Cụ thể, doanh số bán xe bắt đầu ở mức 15.000 chiếc vào năm 2015 và tăng lên hàng năm, đạt đỉnh điểm 25.000 chiếc vào năm 2018.",
+      "Tuy nhiên, đã có sự giảm nhẹ xuống còn 23.000 chiếc vào năm 2019.",
+      "Mặt khác, giá trung bình của xe ô tô giảm dần từ 20.000 USD vào năm 2015 xuống còn 18.000 USD vào năm 2019.",
+      "Dữ liệu này cho thấy khi giá xe giảm, lượng xe bán ra tăng lên, có thể do giá thấp hơn làm cho xe trở nên dễ tiếp cận hơn.",
+      "Mặc dù doanh số bán xe giảm nhẹ vào năm 2019, tổng thể doanh số vẫn cao hơn nhiều so với lúc bắt đầu giai đoạn.",
+      "Xu hướng ngược chiều giữa doanh số và giá cho thấy mối quan hệ mà chi phí thấp hơn có thể đã khuyến khích nhiều người mua xe hơn."
+  ]
+}

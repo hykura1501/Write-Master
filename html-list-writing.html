@@ -1,0 +1,265 @@
+<main class="container pt-5">
+  <!-- Breadcrumb -->
+  <div id="breadcrumb" class="d-flex align-items-center gap-2 text-sm text-gray-400 mb-4">
+    <a class="color-white" href="/writing">Writing</a>
+    <svg class="svg-inline--fa fa-chevron-right small" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M310.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L242.7 256 73.4 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"></path></svg><!-- <i class="fa-solid fa-chevron-right small" aria-hidden="true"></i> Font Awesome fontawesome.com -->
+    <span>Beginner</span>
+    <svg class="svg-inline--fa fa-chevron-right small" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M310.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L242.7 256 73.4 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"></path></svg><!-- <i class="fa-solid fa-chevron-right small" aria-hidden="true"></i> Font Awesome fontawesome.com -->
+    <span>Emails</span>
+  </div>
+  <!-- Section Title -->
+  <div id="section-header" class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-4 gap-2">
+    <h2 class="h4 fw-bold text-warning">Available Exercises</h2>
+    <div class="d-flex flex-column flex-md-row align-items-start align-items-md-center gap-3">
+      <!-- Filter Topic -->
+      <div class="d-flex align-items-center gap-2">
+        <span class="text-gray-400">Filter Topic:</span>
+        <form action="/writing/beginner/email" accept-charset="UTF-8" data-remote="true" method="get">
+          <input type="hidden" name="status" id="status" value="all" autocomplete="off">
+          <select name="category" id="category" class="form-select bg-gray-800 border border-gray-700 text-white" onchange="this.form.requestSubmit();"><option selected="selected" value="all">All</option>
+<option value="0">Personal &amp; Communication</option>
+<option value="1">Everyday Life</option>
+<option value="2">Transportation &amp; Travel</option>
+<option value="3">School &amp; Education</option>
+<option value="4">Work &amp; Business</option>
+<option value="5">Public Services</option>
+<option value="6">Health &amp; Medicine</option>
+<option value="7">Shopping &amp; Money</option>
+<option value="8">Food &amp; Drink</option>
+<option value="9">Entertainment &amp; Leisure</option>
+<option value="10">Nature &amp; Environment</option>
+<option value="11">Science &amp; Technology</option>
+<option value="12">Culture &amp; Society</option>
+<option value="13">Government &amp; Politics</option>
+<option value="14">History &amp; Geography</option>
+<option value="15">Sports &amp; Fitness</option>
+<option value="16">Arts &amp; Literature</option>
+<option value="17">Religion &amp; Spirituality</option>
+<option value="18">Law &amp; Justice</option>
+<option value="19">Philosophy &amp; Ethics</option></select>
+</form>        </div>
+
+        <!-- Filter Status -->
+        <div class="d-flex align-items-center gap-2">
+          <span class="text-gray-400">Filter Status:</span>
+          <form action="/writing/beginner/email" accept-charset="UTF-8" data-remote="true" method="get">
+            <input type="hidden" name="category" id="category" value="all" autocomplete="off">
+            <select name="status" id="status" class="form-select bg-gray-800 border border-gray-700 text-white" onchange="this.form.requestSubmit();"><option selected="selected" value="all">All</option>
+<option value="new">New</option>
+<option value="not_started">Not Started</option>
+<option value="in_progress">In Progress</option>
+<option value="completed">Completed</option></select>
+</form>          </div>
+    </div>
+  </div>
+
+  <!-- Exercise Cards Grid -->
+  <div id="exercise-grid" class="row g-4 mb-4">
+      <div class="col-md-6">
+        <div class="h-100 bg-gray-900 rounded-xl p-6 border border-gray-800 hover:border-amber-500 p-4 border border-dark">
+          <div class="d-flex justify-content-between align-items-start mb-3 gap-2">
+            <div>
+              <h3 class="h5 fw-semibold mb-0">A Heartfelt Thank You for Your Thoughtful Gift!</h3>
+              <span class="badge bg-success text-white" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-custom-class="custom-tooltip" data-bs-title="The number of times you have completed this writing.">
+                Attempt: 1
+              </span>
+            </div>
+            <span class="px-3 py-1 bg-green-500/20 text-green-400 rounded-pill text-sm" style="white-space: nowrap;">Completed</span>
+          </div>
+          <p class="text-gray-400 mb-3">Emily thân mến,
+
+Tôi hy vọng tin nhắn này sẽ đến được với bạn. Tôi muốn cảm ơn bạn vì món quà đáng yêu này. Thật là m...</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <div class="d-flex gap-3">
+              <div class="d-flex align-items-center gap-1 text-sm text-gray-500">
+                <svg class="svg-inline--fa fa-clock" aria-hidden="true" focusable="false" data-prefix="far" data-icon="clock" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M464 256A208 208 0 1 1 48 256a208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0A256 256 0 1 0 0 256zM232 120V256c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24z"></path></svg><!-- <i class="fa-regular fa-clock" aria-hidden="true"></i> Font Awesome fontawesome.com -->
+                <span>6 months ago</span>
+              </div>
+              <div class="d-flex align-items-center gap-1 text-sm text-gray-500">
+                <span> | Personal &amp; Communication</span>
+              </div>
+            </div>
+            <a data-turbolinks="false" href="/writing/4">
+              <button class="btn bg-amber-500 hover:bg-amber-600 color-black rounded-lg text-sm">Start Exercise</button>
+</a>            </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="h-100 bg-gray-900 rounded-xl p-6 border border-gray-800 hover:border-amber-500 p-4 border border-dark">
+          <div class="d-flex justify-content-between align-items-start mb-3 gap-2">
+            <div>
+              <h3 class="h5 fw-semibold mb-0">Time for a Fun Weekend Adventure!</h3>
+              <span class="badge bg-success text-white" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-custom-class="custom-tooltip" data-bs-title="The number of times you have completed this writing.">
+                Attempt: 1
+              </span>
+            </div>
+            <span class="px-3 py-1 bg-green-500/20 text-green-400 rounded-pill text-sm" style="white-space: nowrap;">Completed</span>
+          </div>
+          <p class="text-gray-400 mb-3">Chào Emma,
+
+Tôi hy vọng bạn khỏe! Tôi đang nghĩ rằng chúng ta nên lên kế hoạch cho một chuyến đi chơi cuối tuần sớm t...</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <div class="d-flex gap-3">
+              <div class="d-flex align-items-center gap-1 text-sm text-gray-500">
+                <svg class="svg-inline--fa fa-clock" aria-hidden="true" focusable="false" data-prefix="far" data-icon="clock" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M464 256A208 208 0 1 1 48 256a208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0A256 256 0 1 0 0 256zM232 120V256c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24z"></path></svg><!-- <i class="fa-regular fa-clock" aria-hidden="true"></i> Font Awesome fontawesome.com -->
+                <span>6 months ago</span>
+              </div>
+              <div class="d-flex align-items-center gap-1 text-sm text-gray-500">
+                <span> | Everyday Life</span>
+              </div>
+            </div>
+            <a data-turbolinks="false" href="/writing/7">
+              <button class="btn bg-amber-500 hover:bg-amber-600 color-black rounded-lg text-sm">Start Exercise</button>
+</a>            </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="h-100 bg-gray-900 rounded-xl p-6 border border-gray-800 hover:border-amber-500 p-4 border border-dark">
+          <div class="d-flex justify-content-between align-items-start mb-3 gap-2">
+            <div>
+              <h3 class="h5 fw-semibold mb-0">Checking In: How Are You Today?</h3>
+              <span class="badge bg-success text-white" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-custom-class="custom-tooltip" data-bs-title="The number of times you have completed this writing.">
+                Attempt: 0
+              </span>
+            </div>
+            <span class="px-3 py-1 bg-blue-500/10 text-blue-400 rounded-pill text-sm" style="white-space: nowrap;">New</span>
+          </div>
+          <p class="text-gray-400 mb-3">Xin chào Sarah,
+
+Tôi hy vọng hôm nay bạn khỏe! Tôi muốn hỏi thăm bạn. Dự án của bạn thế nào rồi? Tôi rất mong được ng...</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <div class="d-flex gap-3">
+              <div class="d-flex align-items-center gap-1 text-sm text-gray-500">
+                <svg class="svg-inline--fa fa-clock" aria-hidden="true" focusable="false" data-prefix="far" data-icon="clock" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M464 256A208 208 0 1 1 48 256a208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0A256 256 0 1 0 0 256zM232 120V256c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24z"></path></svg><!-- <i class="fa-regular fa-clock" aria-hidden="true"></i> Font Awesome fontawesome.com -->
+                <span>Never</span>
+              </div>
+              <div class="d-flex align-items-center gap-1 text-sm text-gray-500">
+                <span> | Personal &amp; Communication</span>
+              </div>
+            </div>
+            <a data-turbolinks="false" href="/writing/14">
+              <button class="btn bg-amber-500 hover:bg-amber-600 color-black rounded-lg text-sm">Start Exercise</button>
+</a>            </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="h-100 bg-gray-900 rounded-xl p-6 border border-gray-800 hover:border-amber-500 p-4 border border-dark">
+          <div class="d-flex justify-content-between align-items-start mb-3 gap-2">
+            <div>
+              <h3 class="h5 fw-semibold mb-0">Holiday Plans: What's on Your Agenda?</h3>
+              <span class="badge bg-success text-white" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-custom-class="custom-tooltip" data-bs-title="The number of times you have completed this writing.">
+                Attempt: 0
+              </span>
+            </div>
+            <span class="px-3 py-1 bg-yellow-500/20 text-yellow-400 rounded-pill text-sm" style="white-space: nowrap;">In Progress</span>
+          </div>
+          <p class="text-gray-400 mb-3">Xin chào Sarah,
+
+Tôi hy vọng bạn khỏe! Kỳ nghỉ sắp đến rồi. Bạn có kế hoạch gì cho thời gian này không? Tôi rất háo h...</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <div class="d-flex gap-3">
+              <div class="d-flex align-items-center gap-1 text-sm text-gray-500">
+                <svg class="svg-inline--fa fa-clock" aria-hidden="true" focusable="false" data-prefix="far" data-icon="clock" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M464 256A208 208 0 1 1 48 256a208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0A256 256 0 1 0 0 256zM232 120V256c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24z"></path></svg><!-- <i class="fa-regular fa-clock" aria-hidden="true"></i> Font Awesome fontawesome.com -->
+                <span>11 minutes ago</span>
+              </div>
+              <div class="d-flex align-items-center gap-1 text-sm text-gray-500">
+                <span> | Personal &amp; Communication</span>
+              </div>
+            </div>
+            <a data-turbolinks="false" href="/writing/15">
+              <button class="btn bg-amber-500 hover:bg-amber-600 color-black rounded-lg text-sm">Start Exercise</button>
+</a>            </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="h-100 bg-gray-900 rounded-xl p-6 border border-gray-800 hover:border-amber-500 p-4 border border-dark">
+          <div class="d-flex justify-content-between align-items-start mb-3 gap-2">
+            <div>
+              <h3 class="h5 fw-semibold mb-0">Catching Up and Checking In</h3>
+              <span class="badge bg-success text-white" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-custom-class="custom-tooltip" data-bs-title="The number of times you have completed this writing.">
+                Attempt: 1
+              </span>
+            </div>
+            <span class="px-3 py-1 bg-green-500/20 text-green-400 rounded-pill text-sm" style="white-space: nowrap;">Completed</span>
+          </div>
+          <p class="text-gray-400 mb-3">Xin chào Sarah,
+
+Tôi hy vọng bạn vẫn ổn. Tôi muốn kiểm tra dự án tiếp thị. Mọi việc diễn ra thế nào ở phía bạn? Tôi n...</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <div class="d-flex gap-3">
+              <div class="d-flex align-items-center gap-1 text-sm text-gray-500">
+                <svg class="svg-inline--fa fa-clock" aria-hidden="true" focusable="false" data-prefix="far" data-icon="clock" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M464 256A208 208 0 1 1 48 256a208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0A256 256 0 1 0 0 256zM232 120V256c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24z"></path></svg><!-- <i class="fa-regular fa-clock" aria-hidden="true"></i> Font Awesome fontawesome.com -->
+                <span>6 months ago</span>
+              </div>
+              <div class="d-flex align-items-center gap-1 text-sm text-gray-500">
+                <span> | Work &amp; Business</span>
+              </div>
+            </div>
+            <a data-turbolinks="false" href="/writing/17">
+              <button class="btn bg-amber-500 hover:bg-amber-600 color-black rounded-lg text-sm">Start Exercise</button>
+</a>            </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="h-100 bg-gray-900 rounded-xl p-6 border border-gray-800 hover:border-amber-500 p-4 border border-dark">
+          <div class="d-flex justify-content-between align-items-start mb-3 gap-2">
+            <div>
+              <h3 class="h5 fw-semibold mb-0">Just Checking In!</h3>
+              <span class="badge bg-success text-white" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-custom-class="custom-tooltip" data-bs-title="The number of times you have completed this writing.">
+                Attempt: 0
+              </span>
+            </div>
+            <span class="px-3 py-1 bg-info rounded-pill text-sm" style="white-space: nowrap;">Not Started</span>
+          </div>
+          <p class="text-gray-400 mb-3">Xin chào! Tôi hy vọng bạn khỏe. 
+
+Tôi muốn biết bạn thế nào. Cuối tuần của bạn thế nào? Bạn có làm gì đặc biệt không?...</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <div class="d-flex gap-3">
+              <div class="d-flex align-items-center gap-1 text-sm text-gray-500">
+                <svg class="svg-inline--fa fa-clock" aria-hidden="true" focusable="false" data-prefix="far" data-icon="clock" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M464 256A208 208 0 1 1 48 256a208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0A256 256 0 1 0 0 256zM232 120V256c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24z"></path></svg><!-- <i class="fa-regular fa-clock" aria-hidden="true"></i> Font Awesome fontawesome.com -->
+                <span>2 minutes ago</span>
+              </div>
+              <div class="d-flex align-items-center gap-1 text-sm text-gray-500">
+                <span> | Personal &amp; Communication</span>
+              </div>
+            </div>
+            <a data-turbolinks="false" href="/writing/247">
+              <button class="btn bg-amber-500 hover:bg-amber-600 color-black rounded-lg text-sm">Start Exercise</button>
+</a>            </div>
+        </div>
+      </div>
+    <div class="paging d-flex text-gray-300 mt-3">
+        <span class="pagy-info">Displaying items <b>1-6</b> of <b>652</b> in total</span>
+<nav aria-label="pager" class="table-pagination" role="navigation">
+  <ul class="pagination position-relative">
+      <li class="page-item disabled">
+        <a href="/writing/beginner/email?page=" data-remote="true" rel="prev" class="link-disable"><img class="mr-20px" src="/assets/left-e1725f248f963d1e35b15197c88fd742d72ef1542ef6d77171614b3b4139a1d5.svg"></a>
+      </li>
+        <li class="page-item active">
+          <a class="page-pagy mx-10px color-active" href="javascript:void(0)">1</a>
+        </li>
+        <li class="page-item mx-10px">
+          <a href="/writing/beginner/email?page=2" data-remote="true" rel="next" class="page-pagy">2</a>
+        </li>
+        <li class="page-item mx-10px">
+          <a href="/writing/beginner/email?page=3" data-remote="true" class="page-pagy">3</a>
+        </li>
+        <li class="page-item mx-10px">
+          <a href="/writing/beginner/email?page=4" data-remote="true" class="page-pagy">4</a>
+        </li>
+      <li class="page-item disabled">
+          <a class="page-pagy mx-10px " href="javascript:void(0)">...</a>
+        </li>
+        <li class="page-item mx-10px">
+          <a href="/writing/beginner/email?page=109" data-remote="true" class="page-pagy">109</a>
+        </li>
+      <li class="page-item ml-20px">
+        <a href="/writing/beginner/email?page=2" data-remote="true" rel="next"><img src="/assets/right-4fae652bae3967bd28cc5ae86ff0334d2b2832808dec24c3866417b25a267b15.svg"></a>
+      </li>
+  </ul>
+</nav>
+
+    </div>
+  </div>
+</main>

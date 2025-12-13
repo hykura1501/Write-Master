@@ -1,0 +1,370 @@
+{
+  "id": 248,
+  "title": "Let's Talk About Our Favorite Foods!",
+  "paragraph": "Xin chào Sarah,\n\nTôi hy vọng bạn khỏe! Tôi muốn chia sẻ món ăn yêu thích của mình với bạn. Đó là pizza. Tôi thích pizza vì nó ngon và thú vị khi ăn. Bạn có thể có nhiều loại topping. Topping yêu thích của tôi là pepperoni và nấm. Còn bạn thì sao? Bạn có loại topping pizza yêu thích nào không?\n\nĐôi khi, tôi làm pizza ở nhà. Nó dễ làm và ngon. Tôi thích mời bạn bè đến chia sẻ. Bạn có thích nấu ăn cùng bạn bè không? Điều đó làm cho món ăn ngon hơn nữa!\n\nLần tới chúng ta gặp nhau, chúng ta nên cùng nhau ăn pizza. Chúng ta có thể thử một nhà hàng mới. Bạn nghĩ sao? Tôi mong muốn được nghe suy nghĩ của bạn!\n\nTrân trọng,\nMichael",
+  "vocabs": [
+      {
+          "id": 8266,
+          "keyword": "pizza",
+          "type": "Word",
+          "details": {
+              "meaning": "Bánh nướng tròn, thường có phô mai và các loại nguyên liệu khác.",
+              "pronunciation": "/ˈpiːt͡sə/"
+          },
+          "status": null,
+          "example": "I would like a slice of `pizza`."
+      },
+      {
+          "id": 8268,
+          "keyword": "toppings",
+          "type": "Word",
+          "details": {
+              "meaning": "Các thành phần bổ sung trên món ăn.",
+              "pronunciation": "ˈtɒpɪŋz"
+          },
+          "status": null,
+          "example": "I love adding extra `toppings` to my pizza."
+      },
+      {
+          "id": 8273,
+          "keyword": "pepperoni",
+          "type": "Word",
+          "details": {
+              "meaning": "Một loại xúc xích cay thường dùng trên pizza.",
+              "pronunciation": "/ˌpɛp.əˈroʊ.ni/"
+          },
+          "status": null,
+          "example": "I ordered a large pizza with extra `pepperoni`."
+      },
+      {
+          "id": 767,
+          "keyword": "mushrooms",
+          "type": "Word",
+          "details": {
+              "meaning": "Nấm là một loại thực phẩm hoặc sinh vật không có lá, hoa, hoặc hạt.",
+              "pronunciation": "ˈmʌʃˌrumz"
+          },
+          "status": null,
+          "example": "I added some `mushrooms` to the pasta for extra flavor."
+      },
+      {
+          "id": 1514,
+          "keyword": "friends",
+          "type": "Word",
+          "details": {
+              "meaning": "Bạn bè, những người có quan hệ thân thiết.",
+              "pronunciation": "/frɛndz/"
+          },
+          "status": null,
+          "example": "I have known my best friend since childhood."
+      },
+      {
+          "id": 1367,
+          "keyword": "restaurant",
+          "type": "Word",
+          "details": {
+              "meaning": "Nhà hàng, nơi phục vụ thực phẩm và đồ uống.",
+              "pronunciation": "/ˈrɛstəˌrɒnt/"
+          },
+          "status": null,
+          "example": "We decided to eat at a new `restaurant` downtown."
+      },
+      {
+          "id": 8278,
+          "keyword": "favorite food",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "Món ăn yêu thích.",
+              "pronunciation": "/ˈfeɪ.vər.ɪt fuːd/"
+          },
+          "status": null,
+          "example": "Pizza is my `favorite food`."
+      },
+      {
+          "id": 304965,
+          "keyword": "favorite toppings",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "toppings yêu thích",
+              "pronunciation": "ˈfeɪvərɪt ˈtɑpɪŋz"
+          },
+          "status": null,
+          "example": "My `favorite toppings` on pizza are pepperoni and mushrooms."
+      },
+      {
+          "id": 8284,
+          "keyword": "favorite pizza topping",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "Topping pizza yêu thích.",
+              "pronunciation": "ˈfeɪvərɪt ˈpitsə ˈtɑpɪŋ"
+          },
+          "status": null,
+          "example": "My favorite pizza topping is pepperoni."
+      },
+      {
+          "id": 8289,
+          "keyword": "new restaurant",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "Nhà hàng mới.",
+              "pronunciation": "njuː ˈrɛstəˌrɒnt"
+          },
+          "status": null,
+          "example": "I just discovered a great `new restaurant` downtown."
+      },
+      {
+          "id": 26461,
+          "keyword": "best regards",
+          "type": "Noun phrase",
+          "details": {
+              "meaning": "Lời chào thể hiện sự kính trọng hoặc thân thiện trong thư từ.",
+              "pronunciation": "bɛst rɪˈgɑrdz"
+          },
+          "status": null,
+          "example": "I look forward to hearing from you. `Best regards`, John."
+      },
+      {
+          "id": 26442,
+          "keyword": "hope you are",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "Hy vọng bạn đang (tình trạng, cảm xúc nào đó)",
+              "pronunciation": "hoʊp ju ɑr"
+          },
+          "status": null,
+          "example": "`Hope you are` feeling better after your illness."
+      },
+      {
+          "id": 52331,
+          "keyword": "want to share",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "muốn chia sẻ",
+              "pronunciation": "wɑnt tu ʃɛr"
+          },
+          "status": null,
+          "example": "I `want to share` my ideas with the team."
+      },
+      {
+          "id": 144632,
+          "keyword": "love pizza",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "yêu thích pizza",
+              "pronunciation": "lʌv ˈpiːtsə"
+          },
+          "status": null,
+          "example": "I really `love pizza` and eat it every weekend."
+      },
+      {
+          "id": 304966,
+          "keyword": "like to invite",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "thích mời",
+              "pronunciation": "laɪk tə ɪnˈvaɪt"
+          },
+          "status": null,
+          "example": "I would `like to invite` you to my birthday party."
+      },
+      {
+          "id": 8309,
+          "keyword": "enjoy cooking",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "thích nấu ăn",
+              "pronunciation": "ɪnˈdʒɔɪ ˈkʊkɪŋ"
+          },
+          "status": null,
+          "example": "`enjoy` cooking with friends can make the experience more fun."
+      },
+      {
+          "id": 1480,
+          "keyword": "look forward",
+          "type": "Verb phrase",
+          "details": {
+              "meaning": "mong đợi",
+              "pronunciation": "lʊk ˈfɔːrwərd"
+          },
+          "status": null,
+          "example": "I `look forward` to your response."
+      },
+      {
+          "id": 17808,
+          "keyword": "doing well",
+          "type": "Adjective phrase",
+          "details": {
+              "meaning": "Thực hiện tốt.",
+              "pronunciation": "/ˈduː.ɪŋ wɛl/"
+          },
+          "status": null,
+          "example": "Despite the challenges, she is `doing well` in her studies."
+      },
+      {
+          "id": 304963,
+          "keyword": "easy and delicious",
+          "type": "Adjective phrase",
+          "details": {
+              "meaning": "dễ dàng và ngon miệng",
+              "pronunciation": null
+          },
+          "status": null,
+          "example": "This `easy and delicious` recipe is perfect for beginners."
+      },
+      {
+          "id": 304964,
+          "keyword": "tasty and fun",
+          "type": "Adjective phrase",
+          "details": {
+              "meaning": "Ngon miệng và vui vẻ",
+              "pronunciation": null
+          },
+          "status": null,
+          "example": "The pizza was really `tasty` and satisfying."
+      },
+      {
+          "id": 2274,
+          "keyword": "at home",
+          "type": "Adverbial phrase",
+          "details": {
+              "meaning": "Ở nhà.",
+              "pronunciation": "/æt hoʊm/"
+          },
+          "status": null,
+          "example": "I prefer to work `at home` than in an office."
+      },
+      {
+          "id": 8326,
+          "keyword": "even better",
+          "type": "Adverbial phrase",
+          "details": {
+              "meaning": "còn tốt hơn",
+              "pronunciation": "ˈiːvən ˈbɛtər"
+          },
+          "status": null,
+          "example": "This method is `even better` than the previous one."
+      },
+      {
+          "id": 2058,
+          "keyword": "next time",
+          "type": "Adverbial phrase",
+          "details": {
+              "meaning": "Lần tới",
+              "pronunciation": "nɛkst taɪm"
+          },
+          "status": null,
+          "example": "I will do it `next time`."
+      },
+      {
+          "id": 1184,
+          "keyword": "together",
+          "type": "Adverbial phrase",
+          "details": {
+              "meaning": "cùng nhau",
+              "pronunciation": "/təˈɡɛðər/"
+          },
+          "status": null,
+          "example": "We can achieve more when working `together`."
+      },
+      {
+          "id": 1477,
+          "keyword": "with you",
+          "type": "Prepositional phrase",
+          "details": {
+              "meaning": "với bạn",
+              "pronunciation": "wɪð juː"
+          },
+          "status": null,
+          "example": "`with you` makes everything feel better."
+      },
+      {
+          "id": 2274,
+          "keyword": "at home",
+          "type": "Prepositional phrase",
+          "details": {
+              "meaning": "Ở nhà.",
+              "pronunciation": "/æt hoʊm/"
+          },
+          "status": null,
+          "example": "I prefer to work `at home` than in an office."
+      },
+      {
+          "id": 8331,
+          "keyword": "over to share",
+          "type": "Prepositional phrase",
+          "details": {
+              "meaning": "chia sẻ",
+              "pronunciation": null
+          },
+          "status": null,
+          "example": "I decided to `over to share` my notes with classmates who missed the lecture."
+      },
+      {
+          "id": 11981,
+          "keyword": "with friends",
+          "type": "Prepositional phrase",
+          "details": {
+              "meaning": "Cùng với bạn bè.",
+              "pronunciation": "wɪð frɛnds"
+          },
+          "status": null,
+          "example": "I love to spend my weekends `with friends`."
+      },
+      {
+          "id": 1480,
+          "keyword": "look forward",
+          "type": "Phrasal verb",
+          "details": {
+              "meaning": "mong đợi",
+              "pronunciation": "lʊk ˈfɔːrwərd"
+          },
+          "status": null,
+          "example": "I `look forward` to your response."
+      },
+      {
+          "id": 304962,
+          "keyword": "invite over",
+          "type": "Phrasal verb",
+          "details": {
+              "meaning": "mời ai đó đến chơi hoặc đến nhà",
+              "pronunciation": "ɪnˈvaɪt ˈoʊvər"
+          },
+          "status": null,
+          "example": "I want to `invite over` some friends for dinner this weekend."
+      },
+      {
+          "id": 1731,
+          "keyword": "think about",
+          "type": "Phrasal verb",
+          "details": {
+              "meaning": "suy nghĩ về",
+              "pronunciation": "/θɪŋk əˈbaʊt/"
+          },
+          "status": null,
+          "example": "I need to `think about` the proposal before making a decision."
+      }
+  ],
+  "segment": [
+      "Xin chào Sarah,",
+      "Tôi hy vọng bạn khỏe!",
+      "Tôi muốn chia sẻ món ăn yêu thích của mình với bạn.",
+      "Đó là pizza.",
+      "Tôi thích pizza vì nó ngon và thú vị khi ăn.",
+      "Bạn có thể có nhiều loại topping.",
+      "Topping yêu thích của tôi là pepperoni và nấm.",
+      "Còn bạn thì sao?",
+      "Bạn có loại topping pizza yêu thích nào không?",
+      "Đôi khi, tôi làm pizza ở nhà.",
+      "Nó dễ làm và ngon.",
+      "Tôi thích mời bạn bè đến chia sẻ.",
+      "Bạn có thích nấu ăn cùng bạn bè không?",
+      "Điều đó làm cho món ăn ngon hơn nữa!",
+      "Lần tới chúng ta gặp nhau, chúng ta nên cùng nhau ăn pizza.",
+      "Chúng ta có thể thử một nhà hàng mới.",
+      "Bạn nghĩ sao?",
+      "Tôi mong muốn được nghe suy nghĩ của bạn!",
+      "Trân trọng,",
+      "Michael"
+  ]
+}

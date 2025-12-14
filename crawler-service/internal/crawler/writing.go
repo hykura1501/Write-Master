@@ -95,8 +95,8 @@ func NewWritingCrawler(db *database.DB, baseURL string) *WritingCrawler {
 		totalPages:    make(map[string]int),
 		pagesMutex:    sync.Mutex{},
 		metadataMutex: sync.Mutex{},
-		itemQueue:     make(chan WritingItem, 500), // Buffer for 100 items
-		workerCount:   20,                          // 10 worker goroutines
+		itemQueue:     make(chan WritingItem, 5000), // Buffer for 100 items
+		workerCount:   20,                           // 10 worker goroutines
 		errorFile:     errorFile,
 		errorMutex:    sync.Mutex{},
 	}
@@ -162,6 +162,85 @@ func (wc *WritingCrawler) getSessionCookie() string {
 }
 
 func (wc *WritingCrawler) setupCollector() {
+	// IMPORTANT: Register pagination handler FIRST to ensure it's ready when first page loads
+	// Extract total items and calculate total pages, then generate all page URLs
+	wc.collector.OnHTML("span.pagy-info", func(e *colly.HTMLElement) {
+		// Get text content (handles nested <b> tags)
+		text := strings.TrimSpace(e.DOM.Text())
+		log.Printf("🔍 DEBUG: Found pagy-info text: '%s' (URL: %s)", text, e.Request.URL.String())
+
+		// Extract total items from text like "Displaying items 1-6 of 652 in total"
+		// Also handle format with <b> tags: "Displaying items 1-6 of 652 in total"
+		re := regexp.MustCompile(`of\s+(\d+)\s+in\s+total`)
+		matches := re.FindStringSubmatch(text)
+		if len(matches) > 1 {
+			totalItems, err := strconv.Atoi(matches[1])
+			if err == nil && totalItems > 0 {
+				// Calculate total pages (assuming 6 items per page based on HTML)
+				itemsPerPage := 6
+				totalPages := (totalItems + itemsPerPage - 1) / itemsPerPage // Ceiling division
+
+				log.Printf("📊 Found total items: %d, calculated total pages: %d", totalItems, totalPages)
+
+				// Get base URL
+				currentURL := e.Request.URL
+				basePath := currentURL.Path
+				query := currentURL.Query()
+				query.Del("page") // Remove page parameter if exists
+
+				baseQuery := ""
+				if len(query) > 0 {
+					baseQuery = "?" + query.Encode()
+				}
+
+				key := basePath + baseQuery
+				log.Printf("🔑 DEBUG: Generated key for pagination: '%s' (from URL: %s)", key, currentURL.String())
+
+				// Only generate pages if we haven't done it for this list yet (thread-safe)
+				wc.pagesMutex.Lock()
+				alreadyGenerated := wc.totalPages[key] > 0
+				if !alreadyGenerated {
+					wc.totalPages[key] = totalPages
+					log.Printf("💾 DEBUG: Stored totalPages['%s'] = %d", key, totalPages)
+				} else {
+					log.Printf("⚠️  DEBUG: Key '%s' already exists with value %d - SKIPPING generation", key, wc.totalPages[key])
+				}
+				wc.pagesMutex.Unlock()
+
+				if !alreadyGenerated {
+					// Generate URLs for all pages
+					log.Printf("🚀 Generating URLs for ALL %d pages of '%s'", totalPages, key)
+					queuedCount := 0
+					for page := 1; page <= totalPages; page++ {
+						var pageURL string
+						if baseQuery != "" {
+							pageURL = fmt.Sprintf("%s%s%s&page=%d", wc.baseURL, basePath, baseQuery, page)
+						} else {
+							pageURL = fmt.Sprintf("%s%s?page=%d", wc.baseURL, basePath, page)
+						}
+
+						// Queue the page URL using collector directly to avoid issues
+						if err := wc.collector.Visit(pageURL); err == nil {
+							queuedCount++
+							if page <= 5 || page%20 == 0 || page == totalPages {
+								log.Printf("  ✓ Queued page %d/%d: %s", page, totalPages, pageURL)
+							}
+						} else {
+							log.Printf("  ✗ Failed to queue page %d: %v", page, err)
+						}
+					}
+					log.Printf("✅ Finished queueing %d/%d pages for '%s'", queuedCount, totalPages, key)
+				} else {
+					log.Printf("ℹ️  Pages for '%s' already generated (total: %d) - skipping", key, wc.totalPages[key])
+				}
+			} else {
+				log.Printf("❌ DEBUG: Failed to parse totalItems from: '%s' (error: %v)", text, err)
+			}
+		} else {
+			log.Printf("❌ DEBUG: No match found in pagy-info text: '%s'", text)
+		}
+	})
+
 	// Extract writing items from list pages
 	wc.collector.OnHTML("#exercise-grid .col-md-6", func(e *colly.HTMLElement) {
 		item := wc.extractWritingItem(e, e.Request.URL.Path)
@@ -200,6 +279,7 @@ func (wc *WritingCrawler) setupCollector() {
 
 	// Track visited URLs to avoid duplicates (using collector's visited map)
 	// Extract pagination links - comprehensive approach
+	// Note: This handler is kept as backup, main pagination is handled by pagy-info handler
 	wc.collector.OnHTML("nav.pagination a.page-pagy", func(e *colly.HTMLElement) {
 		href := e.Attr("href")
 		if href != "" && !strings.Contains(href, "javascript:void(0)") {
@@ -212,8 +292,8 @@ func (wc *WritingCrawler) setupCollector() {
 				return
 			}
 
-			log.Printf("Queueing pagination page: %s", fullURL)
-			e.Request.Visit(fullURL)
+			log.Printf("DEBUG: Found pagination link: %s", fullURL)
+			// Don't queue here, let pagy-info handler do it to avoid duplicates
 		}
 	})
 
@@ -232,72 +312,6 @@ func (wc *WritingCrawler) setupCollector() {
 
 			log.Printf("Queueing next page: %s", fullURL)
 			e.Request.Visit(fullURL)
-		}
-	})
-
-	// Extract total items and calculate total pages, then generate all page URLs
-	wc.collector.OnHTML("span.pagy-info", func(e *colly.HTMLElement) {
-		text := e.Text
-		// Extract total items from text like "Displaying items 1-6 of 652 in total"
-		re := regexp.MustCompile(`of\s+(\d+)\s+in\s+total`)
-		matches := re.FindStringSubmatch(text)
-		if len(matches) > 1 {
-			totalItems, err := strconv.Atoi(matches[1])
-			if err == nil && totalItems > 0 {
-				// Calculate total pages (assuming 6 items per page based on HTML)
-				itemsPerPage := 6
-				totalPages := (totalItems + itemsPerPage - 1) / itemsPerPage // Ceiling division
-
-				log.Printf("Found total items: %d, calculated total pages: %d", totalItems, totalPages)
-
-				// Get base URL
-				currentURL := e.Request.URL
-				basePath := currentURL.Path
-				query := currentURL.Query()
-				query.Del("page") // Remove page parameter if exists
-
-				baseQuery := ""
-				if len(query) > 0 {
-					baseQuery = "?" + query.Encode()
-				}
-
-				key := basePath + baseQuery
-
-				// Only generate pages if we haven't done it for this list yet (thread-safe)
-				wc.pagesMutex.Lock()
-				alreadyGenerated := wc.totalPages[key] > 0
-				if !alreadyGenerated {
-					wc.totalPages[key] = totalPages
-				}
-				wc.pagesMutex.Unlock()
-
-				if !alreadyGenerated {
-					// Generate URLs for all pages
-					log.Printf("🚀 Generating URLs for ALL %d pages of %s", totalPages, key)
-					queuedCount := 0
-					for page := 1; page <= totalPages; page++ {
-						var pageURL string
-						if baseQuery != "" {
-							pageURL = fmt.Sprintf("%s%s%s&page=%d", wc.baseURL, basePath, baseQuery, page)
-						} else {
-							pageURL = fmt.Sprintf("%s%s?page=%d", wc.baseURL, basePath, page)
-						}
-
-						// Queue the page URL
-						if err := e.Request.Visit(pageURL); err == nil {
-							queuedCount++
-							if page%20 == 0 || page == 1 || page == totalPages {
-								log.Printf("  ✓ Queued page %d/%d", page, totalPages)
-							}
-						} else {
-							log.Printf("  ✗ Failed to queue page %d: %v", page, err)
-						}
-					}
-					log.Printf("✅ Finished queueing %d/%d pages for %s", queuedCount, totalPages, key)
-				} else {
-					log.Printf("ℹ️  Pages for %s already generated (total: %d)", key, wc.totalPages[key])
-				}
-			}
 		}
 	})
 
@@ -553,6 +567,12 @@ func (wc *WritingCrawler) fetchWritingDetail(id int, isIELTS bool, metadata *Wri
 		}
 	}
 
+	// Convert API vocabularies to model vocabularies (extract from details)
+	vocabs := make([]models.Vocabulary, 0, len(apiResp.Vocabs))
+	for _, av := range apiResp.Vocabs {
+		vocabs = append(vocabs, av.ToVocabulary())
+	}
+
 	if isIELTS {
 		ieltsWriting := &models.IELTSWriting{
 			ID:         apiResp.ID,
@@ -561,7 +581,7 @@ func (wc *WritingCrawler) fetchWritingDetail(id int, isIELTS bool, metadata *Wri
 			CategoryID: categoryID,
 			LevelID:    levelID,
 			TypeID:     typeID,
-			Vocabs:     apiResp.Vocabs,
+			Vocabs:     vocabs,
 			Segments:   apiResp.Segment,
 		}
 		if err := wc.db.SaveIELTSWriting(ieltsWriting); err != nil {
@@ -588,7 +608,7 @@ func (wc *WritingCrawler) fetchWritingDetail(id int, isIELTS bool, metadata *Wri
 			TypeID:       typeID,
 			Status:       metadata.Status,
 			AttemptCount: attemptCount,
-			Vocabs:       apiResp.Vocabs,
+			Vocabs:       vocabs,
 			Segments:     apiResp.Segment,
 		}
 		if err := wc.db.SaveWriting(writing); err != nil {
@@ -612,8 +632,14 @@ func (wc *WritingCrawler) Crawl(level, writingType string, isIELTS bool) error {
 		startURL = fmt.Sprintf("%s/writing/%s/%s", wc.baseURL, level, writingType)
 	}
 
-	log.Printf("Starting crawl for: %s", startURL)
-	return wc.collector.Visit(startURL)
+	log.Printf("🚀 Starting crawl for: %s", startURL)
+	log.Printf("📋 Handlers registered: pagy-info (first), exercise-grid, pagination")
+
+	if err := wc.collector.Visit(startURL); err != nil {
+		return fmt.Errorf("failed to visit start URL: %w", err)
+	}
+
+	return nil
 }
 
 // Wait waits for all crawling to complete

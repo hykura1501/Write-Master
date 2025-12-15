@@ -23,7 +23,7 @@ func NewSentenceHandler(db *database.DB) *SentenceHandler {
 // GetSentences handles POST /api/v2/sentences
 // Expected form data: level=beginner&category=1 or level=beginner&category=law-justice
 func (h *SentenceHandler) GetSentences(c *gin.Context) {
-	level := c.PostForm("level")
+	level := c.Query("level")
 	if level == "" {
 		c.JSON(http.StatusBadRequest, gin.H{"error": "level parameter is required"})
 		return
@@ -37,7 +37,7 @@ func (h *SentenceHandler) GetSentences(c *gin.Context) {
 	}
 
 	// Get category (can be ID or slug)
-	categoryStr := c.PostForm("category")
+	categoryStr := c.Query("category")
 	var categoryID *int
 
 	if categoryStr != "" {

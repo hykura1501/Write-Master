@@ -52,7 +52,7 @@ func (db *DB) GetWritingsList(levelID, typeID, categoryID *int, limit, offset in
 		argPos++
 	}
 
-	query += " ORDER BY w.id DESC"
+	query += " ORDER BY w.id ASC"
 
 	if limit > 0 {
 		query += fmt.Sprintf(" LIMIT $%d", argPos)
